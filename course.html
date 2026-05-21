@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>课程包 · SignBridge</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 顶部导航 -->
+  <div class="nav-bar">
+    <a class="nav-back" href="index.html">← 返回</a>
+    <span class="nav-title">课程包</span>
+  </div>
+
+  <!-- 页面标题 -->
+  <div class="page-header">
+    <h1>学习国家通用手语</h1>
+    <p class="subtitle">公益基础免费 · 主题课程包按需选择</p>
+  </div>
+
+  <div class="page-container" style="padding-top:0;">
+
+    <!-- 基础公益包 -->
+    <div class="course-card free">
+      <span class="badge badge-free free-tag">FREE</span>
+      <h3 style="color:var(--blue);">📖 基础公益包</h3>
+      <p style="font-size:0.85rem;color:var(--text-secondary);">入门 20 词 · 含地方性 vs 国家通用对照</p>
+      <button class="btn btn-primary btn-block mt-8" onclick="showToast('开发中，敬请期待')">
+        免费开始学习
+      </button>
+    </div>
+
+    <!-- 主题课程包 -->
+    <h3 style="font-size:0.95rem;color:var(--text);margin:20px 0 12px;">📦 主题课程包</h3>
+
+    <div class="course-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <div>
+          <h4 style="color:var(--text);">🏥 医疗包</h4>
+          <p style="font-size:0.8rem;color:var(--text-secondary);">医院 / 疼 / 药 / 挂号 / 不舒服</p>
+        </div>
+        <span class="price">99 元</span>
+      </div>
+      <button class="btn btn-outline btn-block btn-sm mt-8" onclick="showToast('开发中，敬请期待')">
+        了解详情
+      </button>
+    </div>
+
+    <div class="course-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <div>
+          <h4 style="color:var(--text);">🚇 出行包</h4>
+          <p style="font-size:0.8rem;color:var(--text-secondary);">公交 / 地铁 / 车站 / 方向 / 回家</p>
+        </div>
+        <span class="price">99 元</span>
+      </div>
+      <button class="btn btn-outline btn-block btn-sm mt-8" onclick="showToast('开发中，敬请期待')">
+        了解详情
+      </button>
+    </div>
+
+    <div class="course-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <div>
+          <h4 style="color:var(--text);">🏫 校园包</h4>
+          <p style="font-size:0.8rem;color:var(--text-secondary);">学校 / 老师 / 同学 / 吃饭 / 喝水</p>
+        </div>
+        <span class="price">99 元</span>
+      </div>
+      <button class="btn btn-outline btn-block btn-sm mt-8" onclick="showToast('开发中，敬请期待')">
+        了解详情
+      </button>
+    </div>
+
+    <div class="course-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <div>
+          <h4 style="color:var(--text);">🤝 公服包</h4>
+          <p style="font-size:0.8rem;color:var(--text-secondary);">公共服务场景常用手语</p>
+        </div>
+        <span class="price">99 元</span>
+      </div>
+      <button class="btn btn-outline btn-block btn-sm mt-8" onclick="showToast('开发中，敬请期待')">
+        了解详情
+      </button>
+    </div>
+
+    <!-- 四合一推荐 -->
+    <div class="course-card recommended mt-12">
+      <span class="badge badge-orange" style="position:absolute;top:12px;right:12px;">⭐ 推荐</span>
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <div>
+          <h4 style="color:var(--text);">📦 四包合一 · 全包</h4>
+          <p style="font-size:0.8rem;color:var(--text-secondary);">医疗 + 出行 + 校园 + 公服全覆盖</p>
+        </div>
+        <span class="price">299 元</span>
+      </div>
+      <button class="btn btn-primary btn-block btn-sm mt-8" onclick="showToast('开发中，敬请期待')">
+        立即购买
+      </button>
+    </div>
+
+    <!-- 公益声明 -->
+    <div class="promise-box mt-20">
+      <h3>💚 公益声明</h3>
+      <ul>
+        <li>✅ 听障用户全部免费</li>
+        <li>✅ 健听学习者付费支持公益基础包持续运营</li>
+        <li>✅ 所有视频均获志愿者授权，非商业商用</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <script src="js/main.js"></script>
+
+</body>
+</html>

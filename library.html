@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>20 词词库 · SignBridge</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 顶部导航 -->
+  <div class="nav-bar">
+    <a class="nav-back" href="index.html">← 返回</a>
+    <span class="nav-title">20 词词库</span>
+  </div>
+
+  <!-- 页面标题 -->
+  <div class="page-header">
+    <h1>首期 20 词 · 河南地区</h1>
+    <p class="subtitle">聚焦河南地方性手语表达，每词含地方 vs 国家标准对照</p>
+  </div>
+
+  <!-- 类别 Tab -->
+  <div class="tab-bar" id="tabBar">
+    <button class="tab-item active" data-category="基础交流">基础交流</button>
+    <button class="tab-item" data-category="医疗求助">医疗求助</button>
+    <button class="tab-item" data-category="出行服务">出行服务</button>
+    <button class="tab-item" data-category="学习生活">学习生活</button>
+  </div>
+
+  <!-- 词条列表 -->
+  <div class="page-container" id="wordList" style="padding-top:0;">
+    <!-- JS 动态渲染 -->
+  </div>
+
+  <!-- 底部说明 -->
+  <div class="page-note">
+    首期仅覆盖 20 个高频词，聚焦河南地区地方性手语表达样本。
+  </div>
+
+  <script src="js/main.js"></script>
+  <script>
+    // --- 词库页逻辑 ---
+    var allWords = [];
+    var currentCategory = '基础交流';
+
+    // 加载数据
+    loadWordData(function (err, data) {
+      if (err) {
+        document.getElementById('wordList').innerHTML =
+          '<p class="text-center text-secondary mt-20">数据加载失败，请刷新重试</p>';
+        return;
+      }
+      allWords = data.words;
+      renderWords(currentCategory);
+    });
+
+    // Tab 切换
+    document.getElementById('tabBar').addEventListener('click', function (e) {
+      if (!e.target.classList.contains('tab-item')) return;
+      var tabs = document.querySelectorAll('.tab-item');
+      for (var i = 0; i < tabs.length; i++) {
+        tabs[i].classList.remove('active');
+      }
+      e.target.classList.add('active');
+      currentCategory = e.target.getAttribute('data-category');
+      renderWords(currentCategory);
+    });
+
+    // 渲染词条
+    function renderWords(category) {
+      var filtered = allWords.filter(function (w) {
+        return w.category === category;
+      });
+
+      var html = '';
+      for (var i = 0; i < filtered.length; i++) {
+        var w = filtered[i];
+        var starBadge = '';
+        if (w.is_main_demo) {
+          starBadge = ' <span class="badge badge-star">⭐ 主演示</span>';
+        }
+        html +=
+          '<div class="word-card">' +
+          '  <div class="word-header">' +
+          '    <span class="word-chinese">' + w.chinese + starBadge + '</span>' +
+          '    <span class="badge badge-blue">' + w.category + '</span>' +
+          '  </div>' +
+          '  <div class="word-english">' + w.english + '</div>' +
+          '  <div class="word-scenario">📋 ' + w.scenario + '</div>' +
+          (w.difference_note ? '<div class="result-diff" style="margin-top:10px;">' + w.difference_note + '</div>' : '') +
+          '</div>';
+      }
+
+      if (filtered.length === 0) {
+        html = '<p class="text-center text-secondary mt-20">该分类暂无词条</p>';
+      }
+
+      document.getElementById('wordList').innerHTML = html;
+    }
+  </script>
+
+</body>
+</html>

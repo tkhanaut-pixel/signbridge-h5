@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>上传识别 · SignBridge</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 顶部导航 -->
+  <div class="nav-bar">
+    <a class="nav-back" href="index.html">← 返回</a>
+    <span class="nav-title">上传识别</span>
+  </div>
+
+  <!-- 页面标题 -->
+  <div class="page-header">
+    <h1>试一试地方性手语表达识别</h1>
+    <p class="subtitle">选择下方样例视频，或上传你自己录制的视频</p>
+  </div>
+
+  <div class="page-container" style="padding-top:0;">
+
+    <!-- 样例视频区 -->
+    <h3 style="font-size:0.95rem;color:var(--text);margin-bottom:10px;">📱 样例视频（点击即可体验识别）</h3>
+    <div class="sample-cards">
+
+      <!-- 医院 -->
+      <div class="sample-card" onclick="recognizeSample('医院')">
+        <div class="sample-emoji">🏥</div>
+        <div class="sample-name">医院</div>
+        <div class="sample-hint">医疗场景</div>
+      </div>
+
+      <!-- 谢谢 -->
+      <div class="sample-card" onclick="recognizeSample('谢谢')">
+        <div class="sample-emoji">🙏</div>
+        <div class="sample-name">谢谢</div>
+        <div class="sample-hint">礼貌场景</div>
+      </div>
+
+      <!-- 帮助 -->
+      <div class="sample-card" onclick="recognizeSample('帮助')">
+        <div class="sample-emoji">🆘</div>
+        <div class="sample-name">帮助</div>
+        <div class="sample-hint">求助场景</div>
+      </div>
+
+    </div>
+
+    <!-- 分割线 -->
+    <div style="display:flex;align-items:center;gap:12px;margin:20px 0;">
+      <div style="flex:1;height:1px;background:#E0E0E0;"></div>
+      <span style="font-size:0.8rem;color:var(--text-light);">或者</span>
+      <div style="flex:1;height:1px;background:#E0E0E0;"></div>
+    </div>
+
+    <!-- 上传区域 -->
+    <div class="upload-area">
+      <button class="btn btn-primary btn-lg btn-block" onclick="document.getElementById('fileInput').click()">
+        📤 选择视频文件
+      </button>
+      <p class="upload-hint">支持 .mp4 / .mov 格式，文件大小不超过 50MB</p>
+      <input type="file" id="fileInput" accept="video/mp4,video/quicktime,.mp4,.mov"
+             onchange="handleFileSelect(this.files[0])">
+    </div>
+
+    <!-- 识别结果区域 -->
+    <div id="resultArea" class="mt-16"></div>
+
+  </div>
+
+  <!-- 底部说明 -->
+  <div class="page-note">
+    ⚠️ 当前为 MVP 验证原型，主演示词为"医院 / 谢谢 / 帮助"。<br>
+    首期仅覆盖 20 个高频词，聚焦河南地区地方性手语表达样本。
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/recognize.js"></script>
+  <script>
+    // 文件选择处理
+    function handleFileSelect(file) {
+      if (!file) return;
+      recognizeUpload(file);
+    }
+  </script>
+
+</body>
+</html>

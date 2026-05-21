@@ -1,0 +1,227 @@
+{
+  "version": "1.0",
+  "total_words": 20,
+  "main_demo_words": ["医院", "谢谢", "帮助"],
+  "words": [
+    {
+      "id": "001",
+      "category": "基础交流",
+      "chinese": "你好",
+      "english": "Hello",
+      "scenario": "见面问候 / 日常打招呼",
+      "hn_video": "assets/videos/HN/HN_你好_01.mp4",
+      "std_video": "assets/videos/STD/STD_你好.mp4",
+      "difference_note": "",
+      "is_main_demo": false
+    },
+    {
+      "id": "002",
+      "category": "基础交流",
+      "chinese": "谢谢",
+      "english": "Thank you",
+      "scenario": "表达感谢 / 接受帮助",
+      "hn_video": "assets/videos/HN/HN_谢谢_01.mp4",
+      "std_video": "assets/videos/STD/STD_谢谢.mp4",
+      "difference_note": "河南部分地区「谢谢」手势为右手在胸前画小圈而非全国通用的拇指弯曲点头",
+      "is_main_demo": true
+    },
+    {
+      "id": "003",
+      "category": "基础交流",
+      "chinese": "对不起",
+      "english": "Sorry",
+      "scenario": "道歉 / 表达歉意",
+      "hn_video": "assets/videos/HN/HN_对不起_01.mp4",
+      "std_video": "assets/videos/STD/STD_对不起.mp4",
+      "difference_note": "",
+      "is_main_demo": false
+    },
+    {
+      "id": "004",
+      "category": "基础交流",
+      "chinese": "帮助",
+      "english": "Help",
+      "scenario": "请求帮助 / 提供援助",
+      "hn_video": "assets/videos/HN/HN_帮助_01.mp4",
+      "std_video": "assets/videos/STD/STD_帮助.mp4",
+      "difference_note": "河南部分地区「帮助」手势为双手合拢前推，区别于国家标准中单手托举的动作",
+      "is_main_demo": true
+    },
+    {
+      "id": "005",
+      "category": "基础交流",
+      "chinese": "不明白",
+      "english": "I don't understand",
+      "scenario": "表示困惑 / 请求重复",
+      "hn_video": "assets/videos/HN/HN_不明白_01.mp4",
+      "std_video": "assets/videos/STD/STD_不明白.mp4",
+      "difference_note": "",
+      "is_main_demo": false
+    },
+    {
+      "id": "006",
+      "category": "医疗求助",
+      "chinese": "医院",
+      "english": "Hospital",
+      "scenario": "就医场景 / 询问医院位置",
+      "hn_video": "assets/videos/HN/HN_医院_01.mp4",
+      "std_video": "assets/videos/STD/STD_医院.mp4",
+      "difference_note": "河南部分地区「医院」手势为食指指向手背加十字，国家通用标准为双手交叉胸前",
+      "is_main_demo": true
+    },
+    {
+      "id": "007",
+      "category": "医疗求助",
+      "chinese": "疼",
+      "english": "Pain / Hurt",
+      "scenario": "描述身体疼痛 / 就医表达",
+      "hn_video": "assets/videos/HN/HN_疼_01.mp4",
+      "std_video": "assets/videos/STD/STD_疼.mp4",
+      "difference_note": "",
+      "is_main_demo": false
+    },
+    {
+      "id": "008",
+      "category": "医疗求助",
+      "chinese": "药",
+      "english": "Medicine",
+      "scenario": "买药 / 服药说明",
+      "hn_video": "assets/videos/HN/HN_药_01.mp4",
+      "std_video": "assets/videos/STD/STD_药.mp4",
+      "difference_note": "",
+      "is_main_demo": false
+    },
+    {
+      "id": "009",
+      "category": "医疗求助",
+      "chinese": "挂号",
+      "english": "Register / Appointment",
+      "scenario": "医院挂号 / 预约就诊",
+      "hn_video": "assets/videos/HN/HN_挂号_01.mp4",
+      "std_video": "assets/videos/STD/STD_挂号.mp4",
+      "difference_note": "",
+      "is_main_demo": false
+    },
+    {
+      "id": "010",
+      "category": "医疗求助",
+      "chinese": "不舒服",
+      "english": "Not feeling well",
+      "scenario": "表达不适 / 就医描述",
+      "hn_video": "assets/videos/HN/HN_不舒服_01.mp4",
+      "std_video": "assets/videos/STD/STD_不舒服.mp4",
+      "difference_note": "",
+      "is_main_demo": false
+    },
+    {
+      "id": "011",
+      "category": "出行服务",
+      "chinese": "公交",
+      "english": "Bus",
+      "scenario": "乘坐公交 / 询问路线",
+      "hn_video": "assets/videos/HN/HN_公交_01.mp4",
+      "std_video": "assets/videos/STD/STD_公交.mp4",
+      "difference_note": "",
+      "is_main_demo": false
+    },
+    {
+      "id": "012",
+      "category": "出行服务",
+      "chinese": "地铁",
+      "english": "Subway / Metro",
+      "scenario": "乘坐地铁 / 问路",
+      "hn_video": "assets/videos/HN/HN_地铁_01.mp4",
+      "std_video": "assets/videos/STD/STD_地铁.mp4",
+      "difference_note": "",
+      "is_main_demo": false
+    },
+    {
+      "id": "013",
+      "category": "出行服务",
+      "chinese": "车站",
+      "english": "Station",
+      "scenario": "火车站/汽车站场景",
+      "hn_video": "assets/videos/HN/HN_车站_01.mp4",
+      "std_video": "assets/videos/STD/STD_车站.mp4",
+      "difference_note": "",
+      "is_main_demo": false
+    },
+    {
+      "id": "014",
+      "category": "出行服务",
+      "chinese": "方向",
+      "english": "Direction",
+      "scenario": "指示方向 / 询问位置",
+      "hn_video": "assets/videos/HN/HN_方向_01.mp4",
+      "std_video": "assets/videos/STD/STD_方向.mp4",
+      "difference_note": "",
+      "is_main_demo": false
+    },
+    {
+      "id": "015",
+      "category": "出行服务",
+      "chinese": "回家",
+      "english": "Go home",
+      "scenario": "表达回家 / 询问路线",
+      "hn_video": "assets/videos/HN/HN_回家_01.mp4",
+      "std_video": "assets/videos/STD/STD_回家.mp4",
+      "difference_note": "",
+      "is_main_demo": false
+    },
+    {
+      "id": "016",
+      "category": "学习生活",
+      "chinese": "学校",
+      "english": "School",
+      "scenario": "学校场景 / 上学",
+      "hn_video": "assets/videos/HN/HN_学校_01.mp4",
+      "std_video": "assets/videos/STD/STD_学校.mp4",
+      "difference_note": "",
+      "is_main_demo": false
+    },
+    {
+      "id": "017",
+      "category": "学习生活",
+      "chinese": "老师",
+      "english": "Teacher",
+      "scenario": "称呼老师 / 课堂场景",
+      "hn_video": "assets/videos/HN/HN_老师_01.mp4",
+      "std_video": "assets/videos/STD/STD_老师.mp4",
+      "difference_note": "",
+      "is_main_demo": false
+    },
+    {
+      "id": "018",
+      "category": "学习生活",
+      "chinese": "同学",
+      "english": "Classmate",
+      "scenario": "称呼同学 / 校园社交",
+      "hn_video": "assets/videos/HN/HN_同学_01.mp4",
+      "std_video": "assets/videos/STD/STD_同学.mp4",
+      "difference_note": "",
+      "is_main_demo": false
+    },
+    {
+      "id": "019",
+      "category": "学习生活",
+      "chinese": "吃饭",
+      "english": "Eat / Meal",
+      "scenario": "用餐场景 / 食堂",
+      "hn_video": "assets/videos/HN/HN_吃饭_01.mp4",
+      "std_video": "assets/videos/STD/STD_吃饭.mp4",
+      "difference_note": "",
+      "is_main_demo": false
+    },
+    {
+      "id": "020",
+      "category": "学习生活",
+      "chinese": "喝水",
+      "english": "Drink water",
+      "scenario": "喝水 / 日常需求",
+      "hn_video": "assets/videos/HN/HN_喝水_01.mp4",
+      "std_video": "assets/videos/STD/STD_喝水.mp4",
+      "difference_note": "",
+      "is_main_demo": false
+    }
+  ]
+}
